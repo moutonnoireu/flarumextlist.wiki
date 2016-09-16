@@ -1,1 +1,1 @@
-Welcome to the flarumextlist wiki!
+Welcome to the Flarum Extension List. Don't be a jerk, here's a public wiki. <3

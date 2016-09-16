@@ -12,7 +12,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 #LANGUAGES
 
- [Arabic](https://discuss.flarum.org/d/991-arabic-extension-is-here-with-rtl-support) (with RTL)
+[Arabic](https://discuss.flarum.org/d/991-arabic-extension-is-here-with-rtl-support) (with RTL)
 
 [Simplified Chinese](https://discuss.flarum.org/d/612-flarum-simplified-chinese-language-pack)
 
@@ -90,6 +90,29 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 #POST EDITOR
 
+[Image Upload](https://discuss.flarum.org/d/1836-flagrow-image-upload-image-uploader-for-flarum-forum-messages) (Upload to imgur, locally and other services and add directory in the editor) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
+
+[Mediaembed](https://discuss.flarum.org/d/647-s9e-mediaembed-embed-videos-and-third-party-content) - Embed videos and third-party content
+
+[Spoiler BBCode](https://discuss.flarum.org/d/3192-spoiler-alert) - Add spoiler to your posts
+
+[Details BBCode](https://discuss.flarum.org/d/3193-details-bbcode) - Details BBCode for Flarum
+
+
 #ADMIN AREA
 
+[Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
+
+[Default Group](https://discuss.flarum.org/d/849-hyn-default-group-assigning-default-group-to-new-users) - add members to a default group upon registration
+
+[Google reCAPTCHA Extension](https://discuss.flarum.org/d/742-google-recaptcha-extension)
+
+[SMTP Config UI](https://discuss.flarum.org/d/1597-configure-smtp-ui) - Configure your SMTP options directly into flarum 
+
+[Flarum favicon](https://discuss.flarum.org/d/1668-matpompili-favicon-add-favicons-to-you-forum-also-supports-mobile-ones) - customize your favicon right inside you admin panel
+
 #SOCIAL MEDIA
+
+[ShareSocial](https://discuss.flarum.org/d/1619-share-social) - Add share facebook, twitter, google plus button to discussions
+
+[Social Profile](https://discuss.flarum.org/d/1929-davis-social-profile) - Add social media buttons to user profiles

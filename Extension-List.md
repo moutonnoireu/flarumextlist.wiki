@@ -111,7 +111,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 [Flarum favicon](https://discuss.flarum.org/d/1668-matpompili-favicon-add-favicons-to-you-forum-also-supports-mobile-ones) - customize your favicon right inside you admin panel
 
-[Admin Dashboard](https://discuss.flarum.org/d/2958-datitisev-admin-dashboard/) - A new admin dashboard that shows some forum's stats and how updated your extensions are
+[Admin Dashboard](https://discuss.flarum.org/d/2958-datitisev-admin-dashboard/) - A new dashboard for flarum that shows some of the forum's stats and how updated your extensions are
 
 #SOCIAL MEDIA
 

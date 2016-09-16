@@ -57,7 +57,36 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 #AUTHENTICATION
 
+[Steam](https://discuss.flarum.org/d/2377-steam-authentication)
+ 
+[Invite Only (Referral Codes)](https://discuss.flarum.org/d/2722-davis-invite-only)
+
+[Google Oauth](https://discuss.flarum.org/d/3117-google-oauth-plugin)
+
+
 #VISUAL
+
+[Custom Header](https://discuss.flarum.org/d/2739-davis-custom-header) - Adds a header above Flarum  ... allows custom Html, CSS, and JS
+
+[Custom Footer](https://discuss.flarum.org/d/2926-davis-custom-footer) Adds a footer where you can put custom html markup 
+
+[LaTeX](https://discuss.flarum.org/d/1861-flagrow-latex-expressions-renderer-for-flarum) - Display Math expressions in flarum by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
+
+[Links](https://discuss.flarum.org/d/2230-links) - Manage Flarum primary navigation links
+
+[Logo](https://discuss.flarum.org/d/1881-logo-extension-adds-a-logo-image-to-your-forum)
+
+[Pages](https://discuss.flarum.org/d/2605-pages) - Create custom static pages in Flarum
+
+[Github auto link](https://discuss.flarum.org/d/2634-github-autolink) - Links issues and commits from Github
+ 
+[samymassoud's RTL](https://discuss.flarum.org/d/2484-flarum-rtl-extension) - Changes text direction from Right to Left by 
+
+[Hazan's RTL](https://discuss.flarum.org/d/2880-flarum-s-rtl-extension) - You can install this extension to change Flarum's system from LTR to RTL
+
+[Secure https](https://discuss.flarum.org/d/2649-davis-secure-https/) - Disallows images to be displayed over http by 
+
+[Summaries](https://discuss.flarum.org/d/2151-summaries-showing-excerpts-on-discussions-page) - display summary excerpts on the discussion list
 
 #POST EDITOR
 

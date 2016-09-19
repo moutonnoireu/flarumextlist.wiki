@@ -92,7 +92,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 [Image Upload](https://discuss.flarum.org/d/1836-flagrow-image-upload-image-uploader-for-flarum-forum-messages) (Upload to imgur, locally and other services and add directory in the editor) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
 
-[Mediaembed](https://discuss.flarum.org/d/647-s9e-mediaembed-embed-videos-and-third-party-content) - Embed videos and third-party content
+[MediaEmbed](https://discuss.flarum.org/d/647-s9e-mediaembed-embed-videos-and-third-party-content) - Embed videos and third-party content
 
 [Spoiler BBCode](https://discuss.flarum.org/d/3192-spoiler-alert) - Add spoiler to your posts
 

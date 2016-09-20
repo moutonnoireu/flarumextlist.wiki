@@ -25,6 +25,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Indonesian](https://discuss.flarum.org/d/1358-indonesian-language-pack)
 * [Italian](https://discuss.flarum.org/d/1354-italian-language-pack)
 * [Korean](https://discuss.flarum.org/d/1114-korean-language-extension) 
+* [Malaysian](https://discuss.flarum.org/d/3787-malaysian-language-pack-for-flarum)
 * [Norwegian](https://discuss.flarum.org/d/2769-norwegian-bokm-l-language-pack)
 * [Romanian](https://discuss.flarum.org/d/2758-romanian-language-pack)
 * [Russian](https://discuss.flarum.org/d/1545-russian-language-pack) 

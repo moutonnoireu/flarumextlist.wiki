@@ -56,7 +56,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Hazan's RTL](https://discuss.flarum.org/d/2880-flarum-s-rtl-extension) - You can install this extension to change Flarum's system from LTR to RTL
 * [Secure https](https://discuss.flarum.org/d/2649-davis-secure-https/) - Disallows images to be displayed over http by 
 * [Summaries](https://discuss.flarum.org/d/2151-summaries-showing-excerpts-on-discussions-page) - display summary excerpts on the discussion list
-
+* [Url transliterator](https://discuss.flarum.org/d/3736) - Small extension that transliterate non ASCII characters in discussion URL.
 
 #POST EDITOR
 

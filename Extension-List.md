@@ -68,7 +68,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 #ADMIN AREA
 
-* [Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
+* ~~[Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)~~
 * [Default Group](https://discuss.flarum.org/d/849-hyn-default-group-assigning-default-group-to-new-users) - add members to a default group upon registration
 * [Google reCAPTCHA Extension](https://discuss.flarum.org/d/742-google-recaptcha-extension)
 * [SMTP Config UI](https://discuss.flarum.org/d/1597-configure-smtp-ui) - Configure your SMTP options directly into flarum 

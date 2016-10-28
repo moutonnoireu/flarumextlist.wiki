@@ -68,9 +68,10 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 #ADMIN AREA
 
-* ~~[Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)~~
+* [Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
 * [Default Group](https://discuss.flarum.org/d/849-hyn-default-group-assigning-default-group-to-new-users) - add members to a default group upon registration
 * [Google reCAPTCHA Extension](https://discuss.flarum.org/d/742-google-recaptcha-extension)
+* [Google reCAPTCHA Extension](https://discuss.flarum.org/d/3707-recaptcha) more recent
 * [SMTP Config UI](https://discuss.flarum.org/d/1597-configure-smtp-ui) - Configure your SMTP options directly into flarum 
 * [Flarum favicon](https://discuss.flarum.org/d/1668-matpompili-favicon-add-favicons-to-you-forum-also-supports-mobile-ones) - customize your favicon right inside you admin panel
 * [Admin Dashboard](https://discuss.flarum.org/d/2958-datitisev-admin-dashboard/) - A new dashboard for flarum that shows some of the forum's stats and how updated your extensions are

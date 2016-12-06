@@ -82,3 +82,4 @@ Here is a more updated and more friendly way to propose modifications/updates to
 
 * [ShareSocial](https://discuss.flarum.org/d/1619-share-social) - Add share facebook, twitter, google plus button to discussions
 * [Social Profile](https://discuss.flarum.org/d/1929-davis-social-profile) - Add social media buttons to user profiles
+* [Syndication](https://discuss.flarum.org/d/4395-syndication-extension-rss-atom-feeds) - Add RSS and Atom feeds

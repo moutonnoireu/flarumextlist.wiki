@@ -42,6 +42,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Steam](https://discuss.flarum.org/d/2377-steam-authentication)
 * [Invite Only (Referral Codes)](https://discuss.flarum.org/d/2722-davis-invite-only)
 * [Google Oauth](https://discuss.flarum.org/d/3117-google-oauth-plugin)
+* [Discord Oauth](https://discuss.flarum.org/d/3468-discord-login-extension)
 
 
 #VISUAL

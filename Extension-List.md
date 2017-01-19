@@ -51,7 +51,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Custom Footer](https://discuss.flarum.org/d/2926-davis-custom-footer) Adds a footer where you can put custom html markup 
 * [LaTeX](https://discuss.flarum.org/d/1861-flagrow-latex-expressions-renderer-for-flarum) - Display Math expressions in flarum by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
 * [Links](https://discuss.flarum.org/d/2230-links) - Manage Flarum primary navigation links
-* [Logo](https://discuss.flarum.org/d/1881-logo-extension-adds-a-logo-image-to-your-forum)
+~~* [Logo](https://discuss.flarum.org/d/1881-logo-extension-adds-a-logo-image-to-your-forum)~~ Abandoned, core functionality in beta.6
 * [Pages](https://discuss.flarum.org/d/2605-pages) - Create custom static pages in Flarum
 * [Github auto link](https://discuss.flarum.org/d/2634-github-autolink) - Links issues and commits from Github
 * [samymassoud's RTL](https://discuss.flarum.org/d/2484-flarum-rtl-extension) - Changes text direction from Right to Left by 

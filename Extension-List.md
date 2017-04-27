@@ -32,6 +32,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Russian](https://discuss.flarum.org/d/1545-russian-language-pack) 
 * [Persian (Farsi)](https://discuss.flarum.org/d/3216-persian-farsi-language-pack)
 * [Spanish](https://discuss.flarum.org/d/663-spanish-extension)
+* [Swedish](https://discuss.flarum.org/d/5615-swedish-language-extension)
 * [Turkish](https://discuss.flarum.org/d/2850-turkish-language-pack)
 * [Turkish](https://discuss.flarum.org/d/1047-turkish-language-extension-flarum-and-extensions)
 * [Vietnamese](https://discuss.flarum.org/d/1057-vietnamese-extension-is-here)

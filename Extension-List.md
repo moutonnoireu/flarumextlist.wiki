@@ -10,7 +10,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 ***
 
 
-#LANGUAGES
+### Languages
 
 * [Arabic](https://discuss.flarum.org/d/991-arabic-extension-is-here-with-rtl-support) (with RTL)
 * [Simplified Chinese](https://discuss.flarum.org/d/612-flarum-simplified-chinese-language-pack)
@@ -38,7 +38,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Vietnamese](https://discuss.flarum.org/d/1057-vietnamese-extension-is-here)
 
 
-#AUTHENTICATION
+### AUTHENTICATION
 
 * [Steam](https://discuss.flarum.org/d/2377-steam-authentication)
 * [Invite Only (Referral Codes)](https://discuss.flarum.org/d/2722-davis-invite-only)
@@ -46,7 +46,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Discord Oauth](https://discuss.flarum.org/d/3468-discord-login-extension)
 
 
-#VISUAL
+### Visual
 
 * [Custom Header](https://discuss.flarum.org/d/2739-davis-custom-header) - Adds a header above Flarum  ... allows custom Html, CSS, and JS
 * [Custom Footer](https://discuss.flarum.org/d/2926-davis-custom-footer) Adds a footer where you can put custom html markup 
@@ -61,7 +61,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Summaries](https://discuss.flarum.org/d/2151-summaries-showing-excerpts-on-discussions-page) - display summary excerpts on the discussion list
 * [Url transliterator](https://discuss.flarum.org/d/3736) - Small extension that transliterate non ASCII characters in discussion URL.
 
-#POST EDITOR
+### Post Editor
 
 * [Image Upload](https://discuss.flarum.org/d/1836-flagrow-image-upload-image-uploader-for-flarum-forum-messages) (Upload to imgur, locally and other services and add directory in the editor) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
 * [Upload](https://discuss.flarum.org/d/4154-flagrow-file-upload-the-intelligent-file-attachment-extension) ( the intelligent file attachment extension) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
@@ -70,7 +70,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Details BBCode](https://discuss.flarum.org/d/3193-details-bbcode) - Details BBCode for Flarum
 
 
-#ADMIN AREA
+### Admin Area
 
 * [Analytics visitor tracking](https://discuss.flarum.org/d/1983-flagrow-analytics-extension-tracking-user-visits) by [Flagrow](https://discuss.flarum.org/d/1832-flagrow-extension-developer-group)
 * [Default Group](https://discuss.flarum.org/d/849-hyn-default-group-assigning-default-group-to-new-users) - add members to a default group upon registration
@@ -81,7 +81,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Admin Dashboard](https://discuss.flarum.org/d/2958-datitisev-admin-dashboard/) - A new dashboard for flarum that shows some of the forum's stats and how updated your extensions are
 
 
-#SOCIAL MEDIA
+### Social Media
 
 * [ShareSocial](https://discuss.flarum.org/d/1619-share-social) - Add share facebook, twitter, google plus button to discussions
 * [Social Profile](https://discuss.flarum.org/d/1929-davis-social-profile) - Add social media buttons to user profiles

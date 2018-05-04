@@ -60,6 +60,7 @@ Here is a more updated and more friendly way to propose modifications/updates to
 * [Secure https](https://discuss.flarum.org/d/2649-davis-secure-https/) - Disallows images to be displayed over http by 
 * [Summaries](https://discuss.flarum.org/d/2151-summaries-showing-excerpts-on-discussions-page) - display summary excerpts on the discussion list
 * [Url transliterator](https://discuss.flarum.org/d/3736) - Small extension that transliterate non ASCII characters in discussion URL.
+* [Frontpage] (https://discuss.flarum.org/d/11676-frontpage-by-fixer112) - Flarum extension to mark discussion to frontpage.
 
 #POST EDITOR
 
